@@ -1,0 +1,7 @@
+<suite name="seo test" verbose="1">
+<test name="perform Broken Valid Links Test and Domain Test and Anchoe tag test">
+<classes>
+<class name="seotest.SEOTest"/>
+</classes>
+</test>
+</suite>
